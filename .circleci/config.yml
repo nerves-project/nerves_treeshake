@@ -10,8 +10,8 @@ latest: &latest
 # Test across Elixir versions
 tags: &tags
   [
-    1.20.5-erlang-29.1.2-alpine-3.24.3,
-    1.17.3-erlang-27.3.4.16-alpine-3.24.1
+    1.20.5-erlang-29.2-alpine-3.25.1,
+    1.17.3-erlang-27.3.4.21-alpine-3.25.1
   ]
 
 jobs:
